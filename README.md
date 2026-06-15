@@ -1,1 +1,1 @@
-Data ANalytics With AI
+Data Analytics With AI
